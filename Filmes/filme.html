@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login | CineCatálogo</title>
+    <style>
+        /* O CSS está incorporado aqui para facilitar, mas em um projeto real, estaria em um arquivo .css separado. */
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            background-color: #141414; /* Fundo escuro de cinema */
+            color: white;
+            background-image: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), url('https://images.unsplash.com/photo-1540656649179-88317a264a75?fit=crop&w=1400&q=80'); /* Imagem de fundo opcional (assentos de cinema) */
+            background-size: cover;
+            background-position: center;
+        }
+        .login-container {
+            background-color: #212121; /* Contêiner mais claro para contraste */
+            padding: 40px;
+            border-radius: 8px;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.5);
+            width: 100%;
+            max-width: 400px;
+            text-align: center;
+            border-top: 5px solid #E50914; /* Cor de destaque (Netflix style) */
+        }
+        .logo {
+            font-size: 2.5em;
+            font-weight: bold;
+            color: #E50914; /* Cor de destaque */
+            margin-bottom: 30px;
+            letter-spacing: 2px;
+        }
+        .logo span {
+            color: white;
+        }
+        h2 {
+            margin-bottom: 25px;
+            color: white;
+        }
+        .input-group {
+            margin-bottom: 20px;
+            text-align: left;
+        }
+        .input-group label {
+            display: block;
+            margin-bottom: 8px;
+            font-size: 0.9em;
+            color: #ccc;
+        }
+        .input-group input {
+            width: 100%;
+            padding: 12px;
+            border: none;
+            border-radius: 4px;
+            background-color: #333;
+            color: white;
+            box-sizing: border-box; /* Inclui padding e border no width */
+            font-size: 1em;
+        }
+        .input-group input:focus {
+            outline: 2px solid #E50914;
+            background-color: #444;
+        }
+        button {
+            width: 100%;
+            padding: 12px;
+            background-color: #E50914; /* Cor principal de ação */
+            color: white;
+            border: none;
+            border-radius: 4px;
+            font-size: 1.1em;
+            font-weight: bold;
+            cursor: pointer;
+            transition: background-color 0.3s ease;
+            margin-top: 10px;
+        }
+        button:hover {
+            background-color: #F40F20;
+        }
+        .links {
+            margin-top: 20px;
+            font-size: 0.9em;
+        }
+        .links a {
+            color: #aaa;
+            text-decoration: none;
+            margin: 0 10px;
+            transition: color 0.3s ease;
+        }
+        .links a:hover {
+            color: #E50914;
+        }
+        /* Estilo para ícones (opcional, requer biblioteca de ícones) */
+        .icon {
+            margin-right: 5px;
+        }
+    </style>
+</head>
+<body>
+    <div class="login-container">
+        <div class="logo">Cine<span>Catálogo</span></div>
+        <h2>Acesso à Plataforma</h2>
+        <form>
+            <div class="input-group">
+                <label for="email"><span class="icon">:e-mail:</span> E-mail</label>
+                <input type="email" id="email" name="email" required placeholder="seu.email@exemplo.com">
+            </div>
+            <div class="input-group">
+                <label for="senha"><span class="icon">:lock:</span> Senha</label>
+                <input type="password" id="senha" name="senha" required placeholder="Mínimo 6 caracteres">
+            </div>
+            <button type="submit">
+                Entrar
+            </button>
+        </form>
+        <div class="links">
+            <a href="#">Esqueceu a senha?</a>
+            <span>|</span>
+            <a href="#">Criar uma conta</a>
+            <a href="cadastro.html">Criar uma conta</a>
+        </div>
+    </div>
+</body>
+</html>
